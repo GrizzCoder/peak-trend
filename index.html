@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>巅峰赛积分趋势 1948 → 1974 → 1841</title>
+<title>巅峰赛积分趋势 1948 → 1974 → 1828</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { height: 100%; }
@@ -44,15 +44,15 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>巅峰赛积分趋势 <span class="num">1948 → 1974 → 1841</span></h1>
-  <div class="sub">2026-11-22 首把起至 11-29 · 共 102 把 · 鼠标悬停（或点按）任意点查看当局详情</div>
+  <h1>巅峰赛积分趋势 <span class="num">1948 → 1974 → 1828</span></h1>
+  <div class="sub">2026-11-22 首把起至 11-29 · 共 103 把 · 鼠标悬停（或点按）任意点查看当局详情</div>
   <div class="stats">
     <div class="stat"><div class="k">起点（11-22 首把前）</div><div class="v">1948</div></div>
     <div class="stat"><div class="k">赛季最高</div><div class="v">1974</div></div>
-    <div class="stat"><div class="k">当前分数</div><div class="v orange">1841</div></div>
-    <div class="stat"><div class="k">距离赛季最高分</div><div class="v">133</div></div>
-    <div class="stat"><div class="k">距离赛季目标 2100 分</div><div class="v">259</div></div>
-    <div class="stat"><div class="k">102 把战绩</div><div class="v">46 胜 56 负</div></div>
+    <div class="stat"><div class="k">当前分数</div><div class="v orange">1828</div></div>
+    <div class="stat"><div class="k">距离赛季最高分</div><div class="v">146</div></div>
+    <div class="stat"><div class="k">距离赛季目标 2100 分</div><div class="v">272</div></div>
+    <div class="stat"><div class="k">103 把战绩</div><div class="v">46 胜 57 负</div></div>
   </div>
   <div class="chartbox" id="chartbox">
     <svg id="chart" aria-label="巅峰赛积分趋势图"></svg>
@@ -86,7 +86,8 @@ const G = [
 ["11-28","21:46","元流之子·射手","L",-12,"4/5/9",""],["11-28","22:13","莱西奥","W",13,"6/6/9",""],["11-28","22:33","元流之子·射手","W",14,"3/1/10",""],
 ["11-29","14:23","元流之子·射手","W",14,"1/1/10",""],["11-29","14:41","元流之子·射手","L",-14,"0/1/0",""],
 ["11-29","15:03","元流之子·射手","L",-14,"0/4/5",""],["11-29","15:22","莱西奥","L",-14,"1/5/4",""],["11-29","15:44","孙权","W",13,"5/3/8",""],["11-29","16:01","后羿","L",-14,"6/7/7",""],["11-29","16:23","公孙离","L",-14,"1/3/1",""],
-["11-29","16:45","貂蝉","W",14,"7/2/6",""],["11-29","17:03","女娲","W",14,"4/1/13","MVP · 银牌中路"],["11-29","17:20","女娲","L",-13,"0/4/5",""],["11-29","17:39","貂蝉","W",21,"6/3/8","MVP · 银牌中路"],["11-29","17:59","貂蝉","L",-13,"2/7/4",""]
+["11-29","16:45","貂蝉","W",14,"7/2/6",""],["11-29","17:03","女娲","W",14,"4/1/13","MVP · 银牌中路"],["11-29","17:20","女娲","L",-13,"0/4/5",""],["11-29","17:39","貂蝉","W",21,"6/3/8","MVP · 银牌中路"],["11-29","17:59","貂蝉","L",-13,"2/7/4",""],
+["11-29","18:20","貂蝉","L",-13,"2/3/1","败方 MVP"]
 ];
 const scores = [START];
 G.forEach(g => scores.push(scores[scores.length - 1] + g[4]));
